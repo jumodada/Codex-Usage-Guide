@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codex 训练营粒子地球课程页</title>
+    <link rel="stylesheet" href="particle_globe.css" />
+  </head>
+  <body id="top">
+    <canvas id="globe-canvas" aria-label="旋转粒子地球动画"></canvas>
+
+    <main class="landing-page">
+      <section class="page-shell hero-shell">
+        <section class="hero-panel">
+          <p class="eyebrow">CODEX TRAINING CAMP</p>
+          <h1>7天带新手学会用 Codex 做项目</h1>
+          <p class="lead">
+            这是一个把粒子地球动效、前端作品感和 Codex 教学流程结合在一起的课程首页示例。
+            你可以直接拿它来演示“如何从读项目、改功能、查报错，走到能展示的作品”。
+          </p>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span>训练形式</span>
+              <strong>7天训练营 / 社群陪跑</strong>
+            </article>
+            <article class="feature-card">
+              <span>核心能力</span>
+              <strong>读项目 / 小步修改 / 自己验证</strong>
+            </article>
+            <article class="feature-card">
+              <span>最终成果</span>
+              <strong>至少 1 个能展示的作品</strong>
+            </article>
+          </div>
+
+          <div class="button-row">
+            <button id="explore-button" type="button">查看 7 天路线</button>
+            <button id="toggle-motion" type="button" class="secondary-button">暂停旋转</button>
+            <button id="burst-button" type="button" class="ghost-button">触发脉冲</button>
+          </div>
+
+          <p class="micro-copy">
+            鼠标左右移动可以改变地球倾斜角度；点击“触发脉冲”可以看到更明显的粒子爆发效果；点击“查看 7 天路线”会滚动到课程安排区域。
+          </p>
+        </section>
+
+        <aside class="metric-panel">
+          <article class="metric-card">
+            <span>粒子数量</span>
+            <strong id="particle-count">420</strong>
+          </article>
+          <article class="metric-card">
+            <span>连接数量</span>
+            <strong id="connection-count">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>动画状态</span>
+            <strong id="motion-status">ON</strong>
+          </article>
+          <article class="metric-card accent-card">
+            <span>训练营节奏</span>
+            <strong>每天 1 个动作</strong>
+            <small>让零基础也能稳步推进</small>
+          </article>
+        </aside>
+      </section>
+
+      <section class="content-stack" id="curriculum">
+        <section class="content-panel section-block">
+          <div class="section-heading">
+            <p class="eyebrow">WHY THIS WORKS</p>
+            <h2>这套课不是教“让 AI 吐代码”，而是教“让 Codex 跟着你推进任务”</h2>
+            <p>
+              对新手来说，真正重要的不是一次生成很多代码，而是形成稳定流程：先看懂，再小改，再验证，最后整理成作品和表达。
+            </p>
+          </div>
+
+          <div class="outcome-grid">
+            <article class="outcome-card">
+              <span>01</span>
+              <h3>先看懂项目</h3>
+              <p>学会让 Codex 解释当前目录、关键文件和运行方式，而不是一上来就乱改。</p>
+            </article>
+            <article class="outcome-card">
+              <span>02</span>
+              <h3>一次只改一个点</h3>
+              <p>学会说清目标、范围、限制和验证方式，避免改动过大导致自己接不住。</p>
+            </article>
+            <article class="outcome-card">
+              <span>03</span>
+              <h3>每轮都验证</h3>
+              <p>学会运行、刷新、排查和总结，让学员真正从“复制党”升级为“会推进项目的人”。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel section-block">
+          <div class="section-heading">
+            <p class="eyebrow">7-DAY ROADMAP</p>
+            <h2>7 天训练营路线图</h2>
+            <p>每天只练一个动作，但每天都要有结果，这样最适合零基础坚持和出成果。</p>
+          </div>
+
+          <div class="curriculum-grid">
+            <article class="day-card">
+              <span>DAY 1</span>
+              <h3>装环境 + 启动 Codex</h3>
+              <p>把终端、项目目录、Codex 和 Python 跑通。</p>
+            </article>
+            <article class="day-card">
+              <span>DAY 2</span>
+              <h3>先让 Codex 解释项目</h3>
+              <p>学会读懂结构、函数、输入输出。</p>
+            </article>
+            <article class="day-card">
+              <span>DAY 3</span>
+              <h3>做第一次小改动</h3>
+              <p>练“目标 + 范围 + 限制 + 验证”提问方式。</p>
+            </article>
+            <article class="day-card">
+              <span>DAY 4</span>
+              <h3>让 Codex 帮你查报错</h3>
+              <p>学会发完整报错，按顺序定位问题。</p>
+            </article>
+            <article class="day-card">
+              <span>DAY 5</span>
+              <h3>做前端作品页</h3>
+              <p>跑通粒子地球，改文案、配色、交互，建立作品感。</p>
+            </article>
+            <article class="day-card">
+              <span>DAY 6</span>
+              <h3>补 README 和说明文档</h3>
+              <p>把项目从“只有代码”变成“能交付”。</p>
+            </article>
+            <article class="day-card">
+              <span>DAY 7</span>
+              <h3>整理作品表达</h3>
+              <p>输出简历描述、作品文案和结营展示内容。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel section-block two-column-panel">
+          <div>
+            <p class="eyebrow">WHAT STUDENTS GET</p>
+            <h2>学员最终会拿到什么</h2>
+            <ul class="value-list">
+              <li>会进入正确目录并启动 <code>codex</code></li>
+              <li>会让 Codex 先解释项目再动手</li>
+              <li>会做一次小功能修改并自己验证</li>
+              <li>会把完整报错发给 Codex 排查</li>
+              <li>会整理出至少 1 个带说明的作品</li>
+            </ul>
+          </div>
+          <div class="quote-card">
+            <p>“先让学生接住一个小动作，再让他们慢慢接住整个项目。”</p>
+            <strong>— 这就是最适合新手的 Codex 教学节奏</strong>
+          </div>
+        </section>
+
+
+        <section class="content-panel section-block two-column-panel marketing-panel">
+          <div>
+            <p class="eyebrow">READY TO SELL</p>
+            <h2>不只是能教学，也能直接做成交与社群运营</h2>
+            <ul class="value-list">
+              <li>可配合课程 PDF 售卖文案手册直接做详情页</li>
+              <li>可配合社群运营文案手册直接发欢迎语和打卡任务</li>
+              <li>可作为海报、长图、社群招募页的底稿页面</li>
+            </ul>
+          </div>
+          <div class="quote-card">
+            <p>“你现在拿到的，不只是课程内容，还有可以直接复制的成交和运营话术。”</p>
+            <strong>— 更适合私域资料包、训练营和社群陪跑场景</strong>
+          </div>
+        </section>
+
+        <section class="content-panel section-block cta-panel">
+          <div class="section-heading compact-heading">
+            <p class="eyebrow">NEXT STEP</p>
+            <h2>把它直接接进你的资料包或训练营</h2>
+            <p>
+              这个页面本身就能拿来当展示页；再配合 `06-codex-teaching-system.md`、`07-codex-7day-training-camp.md`、`08-course-pdf-sales-copy.md` 和 `09-community-launch-copy.md`，你已经有了一套完整的新手 Codex 教学、成交与社群运营骨架。
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a class="cta-link" href="#curriculum">继续查看课程结构</a>
+            <a class="cta-link secondary-link" href="#top">回到顶部</a>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="particle_globe.js"></script>
+  </body>
+</html>
