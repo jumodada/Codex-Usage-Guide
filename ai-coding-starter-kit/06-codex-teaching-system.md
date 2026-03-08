@@ -515,3 +515,6 @@ codex
 
 
 如果你下一步要把这套内容直接做成 7 天训练营、打卡营或陪跑课，可以继续看：`07-codex-7day-training-camp.md`。
+
+
+如果你想看更多“真实问题应该怎么交给 Codex 处理”的具体案例，继续看：`15-codex-real-world-casebook.md`。

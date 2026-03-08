@@ -439,3 +439,6 @@ Codex 7天入门训练营
 
 
 如果你已经准备开始招生和运营社群，下一步直接继续看：`08-course-pdf-sales-copy.md` 和 `09-community-launch-copy.md`。
+
+
+如果你要给学员补更多真实问法和真实案例，也可以继续配合：`15-codex-real-world-casebook.md`。

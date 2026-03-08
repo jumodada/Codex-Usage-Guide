@@ -13,6 +13,10 @@
 
 本工作簿对应的源码目录：`ai-coding-starter-kit/projects`
 
+如果你在学 Python 项目时，发现很多基础概念还不稳，请同步配合阅读：`11-python-self-study-handbook.md`。
+
+如果你在学前端粒子地球项目时，发现 HTML / CSS / JavaScript 基础还比较弱，请同步配合阅读：`12-frontend-ai-self-study.md`。
+
 ## 一、开始前先统一 3 个认知
 
 ## 1.1 你现在的目标不是背代码，而是跑通流程
@@ -1130,3 +1134,6 @@ python -m http.server 8050
 - 能在出问题时先检查目录、命令和刷新/重跑动作
 
 如果这些你大部分都能做到，说明你已经真的开始具备“自学 + 借助 AI 学项目”的能力了。
+
+
+如果你在跑项目时真正遇到报错卡住了，请把这份工作簿和 `13-python-ai-debugging-handbook.md`、`14-frontend-ai-debugging-handbook.md` 配合使用。

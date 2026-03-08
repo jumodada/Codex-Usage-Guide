@@ -454,3 +454,6 @@ for index, item in enumerate(todos, start=1):
 记住：
 
 **学会写代码不是靠看懂所有知识点，而是靠反复完成一个个小任务。**
+
+
+如果你看完这份速学版后，觉得还想把 Python 基础和 AI 学习方法补得更扎实，继续看：`11-python-self-study-handbook.md`。
